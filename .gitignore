@@ -1,0 +1,10 @@
+# Environnement virtuel (se recrée avec : pip install -r requirements.txt)
+.venv/
+
+# Fichiers Jupyter / système
+.ipynb_checkpoints/
+.DS_Store
+__pycache__/
+
+# Notes de séance locales
+CLAUDE.md
